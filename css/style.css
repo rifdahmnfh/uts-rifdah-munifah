@@ -1,0 +1,89 @@
+/* RESET STYLE GLOBAL */
+/* Universal selector (*) untuk mengatur semua elemen */
+* { 
+    /* Membuat padding/border tidak menambah ukuran elemen */
+    box-sizing: border-box; 
+    /* Menghapus margin default dari semua elemen */
+    margin: 0; 
+    /* Menghapus padding default dari semua elemen */
+    padding: 0;  
+    /* Mengatur font family untuk semua elemen */
+    font-family: 'Segoe UI', Tahoma, sans-serif; 
+}
+/* Style untuk body */
+body {
+     /* Warna background halaman */
+    background-image:url("../img/background.jpg") ; 
+    /* Warna teks default */
+    color: #2f3640; 
+    /* Tinggi baris untuk keterbacaan teks */
+    line-height: 1.6; 
+}
+.html{
+    scroll-behavior: smooth;
+}
+/* Header dan navigasi */
+.header-Profil { 
+    /* Warna background header */
+    background-color: #0077b6; 
+    /* Warna teks putih */
+    color: white; 
+    /* Jarak dalam elemen ke konten (padding) */
+    padding: 25px 20px; 
+    /* Mengatur elemen anak horizontal dengan space between */
+    display: flex; 
+    /* Membagi ruang sama rata antar elemen anak */
+    justify-content: space-between; 
+    /* Menyelaraskan elemen anak ke vertikal center */
+    align-items: center; 
+    /* Elemen anak bisa pindah baris jika tidak cukup ruang */
+    flex-wrap: wrap; 
+}
+
+/* Class .intro-section untuk bagian pengenalan */
+.beranda_section { 
+    /* Menempatkan teks ke tengah secara horizontal */
+    text-align: center; 
+    /* Jarak bawah bagian ini */
+    margin-bottom: 30px; 
+    /* Background warna putih */
+    background: white; 
+    /* Jarak dalam elemen */
+    padding: 20px; 
+    /* Sudut elemen melengkung */
+    border-radius: 8px; 
+    /* Bayangan elemen untuk efek kedalaman */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+    /* Garis tebal di atas elemen berwarna kuning */
+    border-top: 4px solid #90e0ef; 
+}
+
+.btnTop{
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    right: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    display: none;
+    z-index: 9999;
+
+}
+
+.footer-instansi { 
+    /* Background footer warna gelap */
+    background-color: #2f3640; 
+    /* Teks footer putih */
+    color: white; 
+    /* Menempatkan teks ke tengah */
+    text-align: center; 
+    /* Jarak dalam footer */
+    padding: 15px; 
+    /* Jarak atas footer dari konten utama */
+    margin-top: 40px; 
+    /* Ukuran font footer */
+    font-size: 14px; 
+}

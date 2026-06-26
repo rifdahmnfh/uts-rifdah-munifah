@@ -1,0 +1,184 @@
+<!-- Deklarasi tipe dokumen HTML5 -->
+<!DOCTYPE html>
+<!-- Tag root dengan atribut lang="id" untuk bahasa Indonesia -->
+<html lang="id">
+<head>
+    <!-- Mengatur encoding karakter ke UTF-8 agar support karakter khusus -->
+    <meta charset="UTF-8">
+    <!-- Setting viewport untuk responsif di perangkat mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Judul halaman yang tampil di browser tab -->
+    <title>Profil Pribadi</title>
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+    <!-- Link file CSS eksternal untuk styling halaman -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!--Header-->
+    <header class="header-Profil">
+        <h1>Website Profil Pribadi</h1>
+        <p>Selamat datang di profil pribadi saya!</p>
+        <p id="jam">Jam</p> 
+    </header>
+    <!--Bootstrap-->
+    <nav class="navbar bg-body-tertiary">
+    <div class="container-fluid justify-content-start">
+        <a class="btn btn-outline-dark me-2" href="#beranda">Beranda</a>
+        <a class="btn btn-outline-dark me-2" href="#profil">Profil</a>
+        <a class="btn btn-outline-dark me-2" href="#pendidikan">Pendidikan</a>
+        <a class="btn btn-outline-dark me-2" href="#skill">Skill dan Hobi</a>
+        <a class="btn btn-outline-dark me-2" href="#kontak">Kontak</a>
+    </div>
+</nav>
+    <!-- Konten Beranda-->
+    <main class="beranda_section container" id="beranda">
+        <h2 id="Beranda">Beranda</h2>
+        <p>Selamat Datang di Website Pribadi Saya
+
+        Terima kasih telah meluangkan waktu untuk mengunjungi website ini. Website ini saya buat sebagai sarana untuk memperkenalkan diri sekaligus berbagi informasi mengenai latar belakang pendidikan, keterampilan, pengalaman, serta berbagai kegiatan dan karya yang pernah saya lakukan. Melalui website ini, saya berharap pengunjung dapat mengenal saya lebih dekat, baik dari sisi akademik maupun minat dan kemampuan yang saya miliki.
+
+        Saya percaya bahwa setiap pengalaman merupakan bagian penting dari proses belajar dan pengembangan diri. Oleh karena itu, website ini juga menjadi tempat untuk mendokumentasikan perjalanan saya dalam menambah pengetahuan, mengasah keterampilan, dan menghadapi berbagai tantangan selama masa perkuliahan. Selain itu, saya memiliki ketertarikan pada bidang teknologi, membaca, dan menggambar yang turut membantu saya mengembangkan kreativitas serta wawasan yang lebih luas.
+
+        Semoga informasi yang terdapat dalam website ini dapat memberikan gambaran yang jelas mengenai diri saya dan menjadi sarana yang bermanfaat untuk berbagi pengetahuan maupun pengalaman. Terima kasih atas kunjungan Anda, dan selamat menjelajahi setiap halaman yang tersedia.</p>       
+    </main>
+    <!-- Konten Profil Saya-->
+    <section class="beranda_section container" id="profil">
+        <h2>Profil Saya</h2>
+        <div class="row g-3 justify-content-start">
+
+        <div class="col-6 col-md-2">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0" id="statBelum"></h5>
+                    <img src="img/pas poto.jpeg" alt="Foto Profil" class="foto-profil" height="200px">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-10">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0" id="statSelesai"></h5>
+                    <p class="text-dark small mb-1">Halo, perkenalkan nama saya Rifdah Munifah. Saya lahir pada tanggal 05 maret 2007 di kota Langsa. Saya merupakan seorang mahasiswi dari Program Studi Pendidikan Teknologi Informasi yang memiliki minat dalam bidang teknologi, pendidikan, dan pengembangan keterampilan digital. Saya senang mempelajari hal-hal baru, terutama yang berkaitan dengan pemanfaatan teknologi untuk mendukung proses belajar dan aktivitas sehari-hari. Selain itu, saya juga berusaha untuk terus mengembangkan kemampuan, baik melalui kegiatan perkuliahan maupun pembelajaran secara mandiri.
+Website ini dibuat sebagai sarana untuk memperkenalkan diri dan berbagi informasi mengenai profil, riwayat pendidikan, keterampilan, hobi, serta kontak yang dapat dihubungi. Melalui website ini, saya berharap pengunjung dapat mengenal saya lebih dekat serta mengetahui berbagai pengalaman dan kemampuan yang saya miliki. Terima kasih telah berkunjung dan meluangkan waktu untuk melihat website ini.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+   <section class="beranda_section container" id="pendidikan">
+    <h2>Pendidikan</h2>
+
+    <div class="row g-3 justify-content-start">
+
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0" id="statBelum">TK</h5>
+                    <p class="text-dark small mb-1">TK IT Al-Izzah</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0" id="statSelesai">SD</h5>
+                    <p class="text-dark small mb-1">MI Al-Ashriyah</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0" id="statPersen">SMP</h5>
+                    <p class="text-dark small mb-1">SMP IT Baitul Qur'an</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0" id="statSelesai">SMA</h5>
+                    <p class="text-dark small mb-1">SMA IT Nurul Fikri BSA</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <section class="beranda_section container" id="skill">
+    <h2>SKILL DAN HOBI</h2>
+
+    <div class="row g-3 justify-content-start">
+
+        <div class="col-6 col-md-6">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0" id="statBelum">Skill</h5>
+                    <p class="text-dark small mb-1">Saya memiliki kemampuan dalam berpikir kritis, pemecahan masalah, serta manajemen waktu yang baik. Selain itu, saya mampu beradaptasi dengan lingkungan dan situasi baru, bekerja sama dalam tim, serta berkomunikasi secara efektif. Saya juga memiliki ketelitian dalam menyelesaikan tugas, rasa tanggung jawab yang tinggi, dan kemauan untuk terus belajar guna mengembangkan pengetahuan maupun keterampilan yang dimiliki.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-6">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3">
+                    <h5 class="fw-bold text-dark mb-0">Hobi</h5>
+                    <p class="text-dark small mb-1">Membaca dan menggambar merupakan hobi yang saya tekuni. Kegiatan membaca membantu memperluas wawasan, meningkatkan kemampuan berpikir analitis, serta menambah pemahaman terhadap berbagai informasi dan pengetahuan. Sementara itu, menggambar menjadi sarana untuk mengembangkan kreativitas, imajinasi, dan ketelitian. Kedua hobi tersebut memberikan manfaat dalam mendukung pengembangan diri, baik dari aspek intelektual maupun kreativitas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>  
+
+
+ <section class="beranda_section container" id="kontak">
+    <h2>KONTAK</h2>
+
+    <div class="row g-3 justify-content-start">
+
+        <div class="col-6 col-md-4">
+           <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3" onclick="bukaEmail()">
+                    <h5 class="fw-bold text-dark mb-0" id="statBelum"> Email</h5>
+                    <p class="text-dark small mb-1"> <img src="img/logo email.png" alt="logo email" class="logo email" height="100px"> rifdahmnfh@gmail.com</p>
+                </div>
+            </div>
+        </div> 
+
+        <div class="col-6 col-md-4">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3" onclick="bukaIG()">
+                    <h5 class="fw-bold text-dark mb-0" >Instagram</h5>
+                    <p class="text-dark small mb-1">  <img src="img/logo instagram.jpg" alt="logo instagram" class="logo instagram" height="100px">@rifdahmnfh</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-4">
+            <div class="card text-center border-0 shadow-sm h-100">
+                <div class="card-body py-3" onclick="bukaWA()">
+                    <h5 class="fw-bold text-dark mb-0" id="statSelesai">Whatsapp</h5>
+                    <p class="text-dark small mb-1"> <img src="img/logo wa.png" alt="logo wa" class="logo wa" height="100px"> 085189416949</p>
+                </div>
+            </div>
+        </div>
+        <button id="btnTop">Kembali Keatas</button>
+<script src="js/script.js"></script>
+    </div>
+</section> 
+    </main>
+    <footer class="footer-instansi">
+        <p>&copy; 2026 Rifdah Munifah | Mahasiswi PTI</p>
+    </footer>
+</body>
+</body>
+</html>
